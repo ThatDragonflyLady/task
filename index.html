@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="list.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Tasks</h1>
+
+        <div class="input-section">
+            <div class="form-row">
+                <input type="text" id="taskName" placeholder="What needs to be done?">
+                <select id="taskTag">
+                    <option value="">No tag</option>
+                    <option value="school">School</option>
+                    <option value="work">Work</option>
+                    <option value="personal">Personal</option>
+                </select>
+                <button id="addBtn">Add</button>
+            </div>
+            <div id="errorBox" class="error-msg"></div>
+        </div>
+
+        <div class="filters">
+            <span>Show:</span>
+            <select id="statusFilter">
+                <option value="all">All</option>
+                <option value="active">Active</option>
+                <option value="completed">Completed</option>
+            </select>
+            <select id="tagFilter">
+                <option value="all">All Tags</option>
+                <option value="school">School</option>
+                <option value="work">Work</option>
+                <option value="personal">Personal</option>
+            </select>
+        </div>
+
+        <ul id="taskList" class="task-list"></ul>
+        <div id="activeCounter" class="counter">0 active tasks</div>
+    </div>
+
+    <script src="list.js"></script>
+</body>
+</html>
